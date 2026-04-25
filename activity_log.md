@@ -1,0 +1,3 @@
+# Activity Log
+
+- [2026-04-25T20:17:20Z] chore: remove deprecated API calls
